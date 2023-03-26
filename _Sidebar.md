@@ -4,7 +4,7 @@
 
 - [기획](https://github.com/BanApp/Be_My_Plant/wiki/Home-%EA%B8%B0%ED%9A%8D)
 - [일정](https://github.com/BanApp/Be_My_Plant/wiki/Home-%EC%9D%BC%EC%A0%95)
-- [Architecture](https://github.com/1006lem/Be-my-Plant/wiki/Home-Architecture)
+- [Architecture](https://github.com/BanApp/Be_My_Plant/wiki/Home-Architecture)
 - [협업 규칙(rule)](https://github.com/1006lem/Be-my-Plant/wiki/Home-%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99)
 
 ## 명세(개발 문서)
