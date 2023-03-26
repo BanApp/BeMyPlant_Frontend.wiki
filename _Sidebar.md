@@ -18,7 +18,7 @@
 <div markdown="1">
 
 - [[2주차 회의록|https://www.notion.so/2023-03-15-1b441a0db96942f2bcfb6db440104ed6]]
-- [[3주차 회의록|https://www.notion.so/2023-03-26-1b441a0db96942f2bcfb6db440104ed6]]
+- [[3주차 회의록|https://www.notion.so/2023-03-26-e353f1d48a3442128aa3d540946f614a]]
 
 <!--백로그(요구사항) 정리-->
 <!--백로그 -> 태스크 단위로 작성-->
