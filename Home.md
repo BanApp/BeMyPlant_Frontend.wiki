@@ -1,6 +1,5 @@
-# Be my Plant ! 
+# Be my Plant!🌿 
 
-![image](https://user-images.githubusercontent.com/68532437/227732727-afd56027-5358-4add-90ac-0b5f4426da92.png)
 
 _실무중심 산학협력 프로젝트 1 (캡스톤) 팀 프로젝트_
 
