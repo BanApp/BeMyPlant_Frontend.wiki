@@ -1,4 +1,4 @@
-# [Be my Plant !](https://github.com/1006lem/Be-my-Plant/wiki)
+# [Be my Plant !](https://github.com/BanApp/Be_My_Plant/wiki)
 
 ## 프로젝트 소개
 
