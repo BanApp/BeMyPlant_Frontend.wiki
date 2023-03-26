@@ -10,7 +10,7 @@
 ## 명세(개발 문서)
 - API 
 - database ERD
-- [UI (Figma)](https://www.figma.com/file/B2yc48OpjzQMSKmVVWyWlw/Be-My-Plant!---UI?node-id=0%3A1&t=RhQTWY5anuPDCITP-1)
+- [UI (Figma)](https://www.figma.com/file/B2yc48OpjzQMSKmVVWyWlw/Be-My-Plant!---UI?t=LAlyl7jVt6hBYHgx-6)
 
 ## 회의(스크럼)
 <details>
